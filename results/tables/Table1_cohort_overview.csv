@@ -1,0 +1,5 @@
+"Dataset","Biospecimen","Assay","Locked role","Samples, n","Donors, n","Harmonized groups","Frozen technical flags"
+"GSE221521","peripheral blood leukocytes","RNA-seq","primary_discovery",193,193,"HC=50;DR=69;DM_NO_DR=74","66/193 (34.2%)"
+"GSE189005","whole blood","microarray","external_validation_and_dn_specificity",45,45,"DN=8;HC=9;DR=10;DM_NO_DR=18","20/45 (44.4%)"
+"GSE185011","PBMC","RNA-seq (FPKM matrix)","small_sample_complication_stress_test",25,25,"DM_NO_DR=5;DN=5;DPN=5;DR=5;HC=5","8/25 (32.0%)"
+"GSE160306","post-mortem retina","total RNA-seq","donor_aware_retinal_concordance",79,43,"DM_NO_DR=20;HC=20;DR=39","21/79 (26.6%)"

@@ -1,0 +1,16 @@
+schema_version: 1
+locked_on: "2026-08-28"
+locked_after_primary_numeric_results: true
+valid_training_locked_cutoff_available: false
+primary_support: "AUROC bootstrap 95% lower bound > 0.5"
+health_control_support: "DR-vs-HC AUROC bootstrap 95% lower bound > 0.5"
+complication_separation_support: "DR-vs-DN or DR-vs-DPN AUROC bootstrap 95% lower bound > 0.5"
+matched_random_support: "empirical upper-tail P < 0.05"
+material_direction_instability: "at least two eligible primary cohorts on opposite sides of AUROC 0.5 and at least one cohort CI excludes 0.5"
+shared_complication_evidence: "supported primary discrimination plus an observed eligible DR-vs-DN or DR-vs-DPN AUROC <= 0.5"
+priority:
+  - "unstable/non-transportable"
+  - "general diabetes signal"
+  - "DR-specific candidate"
+  - "shared microvascular-complication signal"
+  - "insufficient evidence"

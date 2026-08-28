@@ -1,0 +1,24 @@
+{
+  "title": "Cross-cohort transportability and complication specificity of circulating transcriptomic signatures for diabetic retinopathy: a leakage-aware benchmark",
+  "upload_type": "software",
+  "description": "Version 1.0.0 code release for a leakage-aware cross-cohort benchmark of circulating transcriptomic signatures for diabetic retinopathy.",
+  "creators": [
+    {
+      "name": "Ma, Benteng",
+      "orcid": "0000-0001-8795-7291"
+    },
+    {
+      "name": "Chen, Baihua",
+      "orcid": "0000-0001-6367-9119"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "diabetic retinopathy",
+    "transcriptomics",
+    "benchmark",
+    "transportability",
+    "data leakage"
+  ]
+}

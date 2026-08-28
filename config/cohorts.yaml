@@ -1,0 +1,78 @@
+schema_version: 1
+download_date_lock: "2026-08-27"
+cohorts:
+  GSE221521:
+    organism: "Homo sapiens"
+    sample_source: "peripheral blood leukocytes"
+    platform: "Illumina NovaSeq 6000 / GPL24676"
+    assay: "RNA-seq"
+    role: "primary_discovery"
+    expected_n: 193
+    expected_groups:
+      HC: 50
+      DM_NO_DR: 74
+      DR: 69
+    series_matrix_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221521/matrix/GSE221521_series_matrix.txt.gz"
+    processed_urls: []
+    processed_files:
+      - filename: "GSE221521_gene_expression.xls.gz"
+        url: "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE221521&format=file&file=GSE221521_gene_expression.xls.gz"
+    raw_urls: []
+  GSE189005:
+    organism: "Homo sapiens"
+    sample_source: "whole blood"
+    platform: "Affymetrix Human Clariom D Assay / GPL23126"
+    assay: "microarray"
+    role: "external_validation_and_dn_specificity"
+    expected_n: 45
+    expected_groups:
+      HC: 9
+      DM_NO_DR: 18
+      DR: 10
+      DN: 8
+    series_matrix_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE189nnn/GSE189005/matrix/GSE189005_series_matrix.txt.gz"
+    processed_urls: []
+    processed_files:
+      - filename: "GSE189005_Analysis_results-RNA.tar.gz"
+        url: "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE189005&format=file&file=GSE189005_Analysis_results-RNA.tar.gz"
+    raw_urls: []
+    raw_files:
+      - filename: "GSE189005_RAW.tar"
+        url: "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE189005&format=file"
+  GSE185011:
+    organism: "Homo sapiens"
+    sample_source: "PBMC"
+    platform: "Illumina NovaSeq 6000 / GPL24676"
+    assay: "RNA-seq (FPKM matrix)"
+    role: "small_sample_complication_stress_test"
+    expected_n: 25
+    expected_groups:
+      HC: 5
+      DM_NO_DR: 5
+      DR: 5
+      DPN: 5
+      DN: 5
+    series_matrix_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE185nnn/GSE185011/matrix/GSE185011_series_matrix.txt.gz"
+    processed_urls: []
+    processed_files:
+      - filename: "GSE185011_AllSample_matrix_FPKM.txt.gz"
+        url: "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE185011&format=file&file=GSE185011_AllSample_matrix_FPKM.txt.gz"
+    raw_urls: []
+  GSE160306:
+    organism: "Homo sapiens"
+    sample_source: "post-mortem retina"
+    platform: "Illumina HiSeq 4000 / GPL20301"
+    assay: "total RNA-seq"
+    role: "donor_aware_retinal_concordance"
+    expected_n: 79
+    expected_donors: 43
+    expected_groups:
+      HC: null
+      DM_NO_DR: null
+      DR: null
+    series_matrix_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160306/matrix/GSE160306_series_matrix.txt.gz"
+    processed_urls: []
+    processed_files:
+      - filename: "GSE160306_human_retina_DR_totalRNA_counts.txt.gz"
+        url: "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE160306&format=file&file=GSE160306_human_retina_DR_totalRNA_counts.txt.gz"
+    raw_urls: []

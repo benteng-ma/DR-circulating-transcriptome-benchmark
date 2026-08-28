@@ -1,0 +1,3 @@
+schema_version: 1
+policy: "No override may be added without a source citation and decision-log entry."
+overrides: []

@@ -1,0 +1,4 @@
+"model_type","n_signatures","n_samples","n_donors","consensus_correlation"
+"additive",9,79,43,0.206633978699975
+"ordinal",9,79,43,0.21821666891683
+"interaction",9,79,43,0.230048991521155

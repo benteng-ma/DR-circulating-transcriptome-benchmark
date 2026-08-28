@@ -1,0 +1,5 @@
+"dataset_id","organism","sample_type","platform","assay","locked_role","expected_n","observed_n","observed_donors","observed_groups","primary_expression_input","audit_status"
+"GSE221521","Homo sapiens","peripheral blood leukocytes","Illumina NovaSeq 6000 / GPL24676","RNA-seq","primary_discovery",193,193,193,"HC=50;DR=69;DM_NO_DR=74","GSE221521_gene_expression.xls.gz::raw_count","PASS"
+"GSE189005","Homo sapiens","whole blood","Affymetrix Human Clariom D Assay / GPL23126","microarray","external_validation_and_dn_specificity",45,45,45,"DN=8;HC=9;DR=10;DM_NO_DR=18","GSE189005_RAW.tar::raw_CEL","PASS"
+"GSE185011","Homo sapiens","PBMC","Illumina NovaSeq 6000 / GPL24676","RNA-seq (FPKM matrix)","small_sample_complication_stress_test",25,25,25,"DM_NO_DR=5;DN=5;DPN=5;DR=5;HC=5","GSE185011_AllSample_matrix_FPKM.txt.gz::FPKM","PASS"
+"GSE160306","Homo sapiens","post-mortem retina","Illumina HiSeq 4000 / GPL20301","total RNA-seq","donor_aware_retinal_concordance",79,79,43,"DM_NO_DR=20;HC=20;DR=39","GSE160306_human_retina_DR_totalRNA_counts.txt.gz::raw_count","PASS"

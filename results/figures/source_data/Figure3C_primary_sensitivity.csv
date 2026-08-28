@@ -1,0 +1,65 @@
+"dataset_id","signature_id","sensitivity_analysis","positive_n","negative_n","evaluable","primary_auroc","sensitivity_auroc","auroc_ci_low","auroc_ci_high","auroc_change","direction_stable","bootstrap_replicates","signature_name","analysis"
+"GSE185011","SIG_P390_3G","highest_iqr_duplicate_collapse",5,5,TRUE,0.96,0.96,0.84,1,0,TRUE,2000,"OSER1-HIPK2-DDRGK1","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P390_3G","exclude_frozen_technical_flags",3,5,TRUE,0.96,0.933333333333333,0.733333333333333,1,-0.0266666666666666,TRUE,2000,"OSER1-HIPK2-DDRGK1","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P396_6G","highest_iqr_duplicate_collapse",5,5,TRUE,0.52,0.52,0.12,1,0,TRUE,2000,"PANoptosis-6","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P396_6G","exclude_frozen_technical_flags",3,5,TRUE,0.52,0.866666666666667,0.6,1,0.346666666666667,TRUE,2000,"PANoptosis-6","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P397_2G","highest_iqr_duplicate_collapse",5,5,TRUE,0,0,0,0,0,TRUE,2000,"PTAR1-SLC25A34","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P397_2G","exclude_frozen_technical_flags",3,5,TRUE,0,0,0,0,0,TRUE,2000,"PTAR1-SLC25A34","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P416_2G","highest_iqr_duplicate_collapse",5,5,TRUE,0.84,0.84,0.52,1,0,TRUE,2000,"SLC1A5-RPS21","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P416_2G","exclude_frozen_technical_flags",3,5,TRUE,0.84,0.8,0.4,1,-0.0399999999999999,TRUE,2000,"SLC1A5-RPS21","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P417_2G","highest_iqr_duplicate_collapse",5,5,TRUE,0.48,0.48,0.12,1,0,TRUE,2000,"SPDEF-SLC25A41","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P417_2G","exclude_frozen_technical_flags",3,5,TRUE,0.48,0.533333333333333,0,1,0.0533333333333333,FALSE,2000,"SPDEF-SLC25A41","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P421_GREEN4","highest_iqr_duplicate_collapse",5,5,TRUE,0.72,0.72,0.36,1,0,TRUE,2000,"Green-module-4","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P421_GREEN4","exclude_frozen_technical_flags",3,5,TRUE,0.72,0.6,0.2,1,-0.12,TRUE,2000,"Green-module-4","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P421_MAGENTA2","highest_iqr_duplicate_collapse",5,5,TRUE,0.24,0.24,0,0.64,0,TRUE,2000,"Validated-magenta-2","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P421_MAGENTA2","exclude_frozen_technical_flags",3,5,TRUE,0.24,0.4,0,0.866666666666667,0.16,TRUE,2000,"Validated-magenta-2","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P422_3G","highest_iqr_duplicate_collapse",5,5,TRUE,0.68,0.68,0.28,1,0,TRUE,2000,"Glycosylation-3","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P422_3G","exclude_frozen_technical_flags",3,5,TRUE,0.68,0.666666666666667,0,1,-0.0133333333333334,TRUE,2000,"Glycosylation-3","GSE185011
+Technical flags excluded"
+"GSE185011","SIG_P425_FLNA1","highest_iqr_duplicate_collapse",5,5,TRUE,0.84,0.84,0.52,1,0,TRUE,2000,"FLNA-only","GSE185011
+Highest-IQR collapse"
+"GSE185011","SIG_P425_FLNA1","exclude_frozen_technical_flags",3,5,TRUE,0.84,0.733333333333333,0.266666666666667,1,-0.106666666666667,TRUE,2000,"FLNA-only","GSE185011
+Technical flags excluded"
+"GSE189005","SIG_P396_6G","highest_iqr_duplicate_collapse",10,18,TRUE,0.338888888888889,0.338888888888889,0.133333333333333,0.577777777777778,-1.11022302462516e-16,TRUE,2000,"PANoptosis-6","GSE189005
+Highest-IQR collapse"
+"GSE189005","SIG_P396_6G","exclude_frozen_technical_flags",6,10,TRUE,0.338888888888889,0.283333333333333,0.0666666666666667,0.583333333333333,-0.0555555555555557,TRUE,2000,"PANoptosis-6","GSE189005
+Technical flags excluded"
+"GSE189005","SIG_P397_2G","highest_iqr_duplicate_collapse",10,18,TRUE,0.511111111111111,0.511111111111111,0.283333333333333,0.727777777777778,1.11022302462516e-16,TRUE,2000,"PTAR1-SLC25A34","GSE189005
+Highest-IQR collapse"
+"GSE189005","SIG_P397_2G","exclude_frozen_technical_flags",6,10,TRUE,0.511111111111111,0.633333333333333,0.3,0.9,0.122222222222222,TRUE,2000,"PTAR1-SLC25A34","GSE189005
+Technical flags excluded"
+"GSE189005","SIG_P421_GREEN4","highest_iqr_duplicate_collapse",10,18,TRUE,0.552777777777778,0.55,0.333333333333333,0.75,-0.00277777777777799,TRUE,2000,"Green-module-4","GSE189005
+Highest-IQR collapse"
+"GSE189005","SIG_P421_GREEN4","exclude_frozen_technical_flags",6,10,TRUE,0.552777777777778,0.591666666666667,0.3,0.866666666666667,0.0388888888888886,TRUE,2000,"Green-module-4","GSE189005
+Technical flags excluded"
+"GSE189005","SIG_P421_MAGENTA2","highest_iqr_duplicate_collapse",10,18,TRUE,0.483333333333333,0.483333333333333,0.272083333333333,0.705555555555556,3.33066907387547e-16,TRUE,2000,"Validated-magenta-2","GSE189005
+Highest-IQR collapse"
+"GSE189005","SIG_P421_MAGENTA2","exclude_frozen_technical_flags",6,10,TRUE,0.483333333333333,0.466666666666667,0.183333333333333,0.783333333333333,-0.0166666666666663,TRUE,2000,"Validated-magenta-2","GSE189005
+Technical flags excluded"
+"GSE189005","SIG_P422_3G","highest_iqr_duplicate_collapse",10,18,TRUE,0.372222222222222,0.372222222222222,0.160972222222222,0.611111111111111,2.22044604925031e-16,TRUE,2000,"Glycosylation-3","GSE189005
+Highest-IQR collapse"
+"GSE189005","SIG_P422_3G","exclude_frozen_technical_flags",6,10,TRUE,0.372222222222222,0.633333333333333,0.266666666666667,0.916666666666667,0.261111111111111,FALSE,2000,"Glycosylation-3","GSE189005
+Technical flags excluded"
+"GSE189005","SIG_P425_FLNA1","highest_iqr_duplicate_collapse",10,18,TRUE,0.405555555555556,0.405555555555556,0.177777777777778,0.633333333333333,-4.44089209850063e-16,TRUE,2000,"FLNA-only","GSE189005
+Highest-IQR collapse"
+"GSE189005","SIG_P425_FLNA1","exclude_frozen_technical_flags",6,10,TRUE,0.405555555555556,0.383333333333333,0.116666666666667,0.666666666666667,-0.0222222222222226,TRUE,2000,"FLNA-only","GSE189005
+Technical flags excluded"
+"GSE221521","SIG_P422_3G","highest_iqr_duplicate_collapse",69,74,TRUE,0.490207598903251,0.490207598903251,0.394041323932628,0.586178025851939,5.55111512312578e-17,TRUE,2000,"Glycosylation-3","GSE221521
+Highest-IQR collapse"
+"GSE221521","SIG_P422_3G","exclude_frozen_technical_flags",49,45,TRUE,0.490207598903251,0.486167800453515,0.368242630385488,0.605929705215419,-0.00403979844973623,TRUE,2000,"Glycosylation-3","GSE221521
+Technical flags excluded"

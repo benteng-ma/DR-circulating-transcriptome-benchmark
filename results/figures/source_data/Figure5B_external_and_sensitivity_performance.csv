@@ -1,0 +1,7 @@
+"dataset_id","model_label","auroc","ci_low","ci_high"
+"GSE189005","Primary locked model",0.516666666666667,0.288888888888889,0.733333333333333
+"GSE185011","Primary locked model",0.68,0.28,1
+"GSE189005","Hallmark-only sensitivity",0.472222222222222,0.244305555555556,0.705555555555556
+"GSE185011","Hallmark-only sensitivity",0.64,0.24,0.96
+"GSE189005","Flag-exclusion sensitivity",0.416666666666667,0.194444444444444,0.655555555555556
+"GSE185011","Flag-exclusion sensitivity",0.72,0.36,1

@@ -1,0 +1,10 @@
+"dataset_id","signature_id","paper_id","total_genes","measured_genes","coverage","missing_genes","coverage_class","lineage_class","lineage_eligible","evaluable_primary"
+"GSE189005","SIG_P390_3G","P39022342",3,3,1,"","primary","partially_contaminated",FALSE,FALSE
+"GSE189005","SIG_P396_6G","P39697326",6,5,0.833333333333333,"PLSCR3","primary","independent",TRUE,TRUE
+"GSE189005","SIG_P397_2G","P39762849",2,2,1,"","primary","independent",TRUE,TRUE
+"GSE189005","SIG_P416_2G","P41601931",2,2,1,"","primary","reused",FALSE,FALSE
+"GSE189005","SIG_P417_2G","P41716682",2,2,1,"","primary","partially_contaminated",FALSE,FALSE
+"GSE189005","SIG_P421_GREEN4","P42129911",4,4,1,"","primary","independent",TRUE,TRUE
+"GSE189005","SIG_P421_MAGENTA2","P42129911",2,2,1,"","primary","independent",TRUE,TRUE
+"GSE189005","SIG_P422_3G","P42232971",3,3,1,"","primary","independent",TRUE,TRUE
+"GSE189005","SIG_P425_FLNA1","P42511525",1,1,1,"","primary","independent",TRUE,TRUE

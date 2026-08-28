@@ -1,0 +1,3 @@
+"resource","package","package_version","database_or_model_version","pathway_n","gene_rows","access_date"
+"MSigDB Hallmark","msigdbr","26.1.1","2026.1.Hs",50,7322,"2026-08-28"
+"PROGENy human full model","progeny","1.34.0","model_human_full",14,1400,"2026-08-28"

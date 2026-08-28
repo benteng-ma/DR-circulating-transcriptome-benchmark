@@ -1,0 +1,34 @@
+schema_version: 1
+locked_on: "2026-08-28"
+dataset_id: "GSE160306"
+analysis_role: "exploratory_cross_tissue_directional_concordance"
+diagnostic_performance_allowed: false
+score_orientation: "higher_is_more_DR"
+score_standardization: "z_score_across_all_79_retinal_samples_after_frozen_signature_scoring"
+stage_levels:
+  - "CONTROL"
+  - "DIABETES_NO_DR"
+  - "NPDR"
+  - "NPDR_DME"
+  - "PDR_DME"
+stage_ordinal_codes:
+  CONTROL: 0
+  DIABETES_NO_DR: 1
+  NPDR: 2
+  NPDR_DME: 3
+  PDR_DME: 4
+region_reference: "Macula"
+primary_model: "score_z ~ dr_stage + retinal_region + age_z + sex + rin_z + pmi_z + (1 | donor_id)"
+ordinal_model: "score_z ~ stage_ordinal + retinal_region + age_z + sex + rin_z + pmi_z + (1 | donor_id)"
+interaction_model: "score_z ~ dr_stage * retinal_region + age_z + sex + rin_z + pmi_z + (1 | donor_id)"
+inference: "lmerTest Satterthwaite"
+multiple_testing: "Benjamini-Hochberg within stage-contrast, ordinal-trend, region-effect, and interaction families"
+primary_samples: "all samples; frozen technical flags retained"
+interpretation: "positive score effects are directionally concordant with the published blood/DR orientation; not diagnostic or causal evidence"
+technical_flag_sensitivity:
+  sample_rule: "exclude every sample with the outcome-blind technical_flag_any frozen during preprocessing"
+  score_scale: "retain the all-79-sample score_z values; do not re-standardize after exclusion"
+  model: "limma duplicateCorrelation with donor block and the same additive and ordinal covariates"
+  interaction_model: "not estimable because exclusion leaves zero PDR_DME-periphery samples"
+  robustness_rule: "same direction and BH q<0.05 in both the all-sample duplicateCorrelation and flag-exclusion analyses"
+  pdr_caution: "only two PDR_DME macular samples remain; PDR estimates are highly fragile regardless of p-value"

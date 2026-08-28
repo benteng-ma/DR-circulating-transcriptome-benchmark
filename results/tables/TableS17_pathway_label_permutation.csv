@@ -1,0 +1,2 @@
+"algorithm","outer_repeats","observed_first_repeat_auroc","permutations","null_mean","null_sd","null_q95","empirical_p_upper","interpretation"
+"ridge_logistic",1,0.719349784567176,200,0.502292401096749,0.0603336825465567,0.600372111241676,0.00497512437810945,"limited_ridge_only_single_repeat_nested_permutation_audit"

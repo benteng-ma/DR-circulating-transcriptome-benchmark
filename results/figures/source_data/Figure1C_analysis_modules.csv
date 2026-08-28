@@ -1,0 +1,5 @@
+"module","check","status"
+"Published signatures","Transportability + matched null","9 signatures"
+"Pathway model","Repeated nested CV + zero recalibration","34 active pathways"
+"Retinal analysis","Donor-aware stage/region models","43 donors"
+"Final interpretation","Prespecified multi-gate classification","No diagnostic claim"

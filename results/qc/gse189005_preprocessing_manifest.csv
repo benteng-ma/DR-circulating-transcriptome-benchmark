@@ -1,0 +1,3 @@
+"artifact","local_file","bytes","sha256","feature_count","sample_count","generated_at","git_commit","verified"
+"gene_expression_object","E:/1 Codex project/17_DR_Circulating_Transcriptome_Benchmark/data/processed/GSE189005_rma_gene_expression.rds",15426796,"38b87cb7f7725397bac32101a1db4c12ccd2b6ed658075601079a8e43936f376",24087,45,"2026-08-28T00:35:32+0800","0772f82d5ef0c0d2feada3b69665194bf77d4668",TRUE
+"feature_mapping","E:/1 Codex project/17_DR_Circulating_Transcriptome_Benchmark/data/processed/GSE189005_clariom_mapping.rds",229076,"e20960bd17289d88ee318533fd768c1db05a63a858a23cbd6a4be14f509d94c9",138745,,"2026-08-28T00:35:32+0800","0772f82d5ef0c0d2feada3b69665194bf77d4668",TRUE

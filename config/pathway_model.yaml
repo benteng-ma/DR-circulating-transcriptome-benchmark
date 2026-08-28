@@ -1,0 +1,78 @@
+schema_version: 1
+locked_on: "2026-08-28"
+analysis_role: "optional_leakage_safe_pathway_benchmark"
+discovery_dataset: "GSE221521"
+external_datasets:
+  - "GSE189005"
+  - "GSE185011"
+primary_contrast: "DR_vs_DM_NO_DR"
+outcome_positive: "DR"
+pathway_resources:
+  hallmark:
+    package: "msigdbr"
+    package_version: "26.1.1"
+    collection: "H"
+    scoring: "mean within-sample normalized rank"
+  progeny:
+    package: "progeny"
+    package_version: "1.34.0"
+    model_object: "model_human_full"
+    top_genes_per_pathway: 100
+    ordering: "ascending p.value, descending absolute weight, HGNC symbol"
+    scoring: "mean positive-gene rank minus mean negative-gene rank"
+gene_set_filter:
+  min_genes: 15
+  max_genes: 200
+  discovery_coverage_min: 0.80
+  each_external_coverage_min: 0.70
+  external_coverage_uses_outcomes: false
+feature_processing:
+  correlation_threshold: 0.90
+  correlation_rule: "within each analysis-training set, scan pathway_id alphabetically and remove a later pathway when absolute Pearson correlation with any retained pathway is at least the threshold"
+  zero_variance_rule: "training data only"
+  standardization: "training mean and standard deviation only"
+nested_cv:
+  outer_folds: 5
+  outer_repeats: 10
+  inner_folds: 5
+  seed: 20260827
+  algorithms:
+    - "simple_unpenalized_pathway_score"
+    - "ridge_logistic"
+    - "elastic_net_logistic"
+  elastic_alpha_grid:
+    - 0.25
+    - 0.50
+    - 0.75
+    - 1.00
+  simple_top_k_grid:
+    - 1
+    - 3
+    - 5
+    - 10
+  glmnet_measure: "auc"
+  lambda_grid_max: 1.0
+  lambda_grid_min: 0.0001
+  lambda_grid_points: 60
+  lambda_rule: "maximum inner mean AUROC; ties choose larger lambda"
+  elastic_alpha_tie_rule: "choose the smaller alpha"
+  algorithm_rule: "highest mean outer-repeat AUROC; if within 0.01 of best choose simple, then ridge, then elastic net"
+  oof_aggregation: "mean probability across the ten outer assessment predictions per sample"
+final_lock:
+  cutoff_rule: "maximize Youden J on aggregated discovery OOF probabilities; ties minimize absolute sensitivity-specificity difference, then choose the higher cutoff"
+  final_feature_filter: "repeat the frozen outcome-blind correlation and variance rules on all discovery samples"
+  final_hyperparameters: "five-fold discovery-only cross-validation with the frozen algorithm grid and seed"
+success_label: "consensus score"
+failure_label: "pathway-based benchmark model"
+consensus_gates:
+  discovery_oof_auroc_ci_low_above: 0.50
+  gse189005_external_auroc_ci_low_above: 0.50
+  gse185011_external_auroc_above: 0.50
+  max_active_pathways: 10
+  median_outer_active_set_jaccard_min: 0.50
+  selected_pathway_sign_stability_min: 0.80
+  complication_fpr_margin_over_same_cohort_dm: 0.20
+  fixed_cutoff_non_degenerate: "at least one true-positive DR sample in each external primary cohort"
+  retinal_ordinal_q_below: 0.05
+  retinal_flag_exclusion_required: true
+interpretation: "cross-sectional discrimination only; external cohorts never select pathways, coefficients, hyperparameters, score direction, or cutoff"

@@ -1,0 +1,11 @@
+"to","from","x_from","y_from","x_to","y_to"
+"interpretation","pathway",2.45,1.95,2.45,0.65
+"interpretation","retina",3.55,1.95,2.45,0.65
+"interpretation","signature",1.25,1.95,2.45,0.65
+"pathway","GSE185011",3,3.25,2.45,1.95
+"pathway","GSE189005",2,3.25,2.45,1.95
+"pathway","GSE221521",1,3.25,2.45,1.95
+"retina","GSE160306",4,3.25,3.55,1.95
+"signature","GSE185011",3,3.25,1.25,1.95
+"signature","GSE189005",2,3.25,1.25,1.95
+"signature","GSE221521",1,3.25,1.25,1.95

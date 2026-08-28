@@ -1,0 +1,33 @@
+schema_version: 1
+locked_on: "2026-08-28"
+timing: "operationalized_after_primary_pathway_results_under_the_preexisting_sensitivity_plan"
+replacement_of_primary_allowed: false
+pathway_variants:
+  - name: "hallmark_only_all_samples"
+    pathway_source: "HALLMARK"
+    discovery_samples: "all"
+  - name: "all_resources_exclude_frozen_flags"
+    pathway_source: "ALL_ELIGIBLE"
+    discovery_samples: "exclude_frozen_technical_flags"
+model_workflow: "repeat the frozen 5x10 outer and 5-fold inner three-algorithm workflow; external cohorts remain untouched"
+algorithm_tolerance: 0.01
+label_permutation:
+  permutations: 200
+  algorithm: "ridge_logistic"
+  outer_folds: 5
+  outer_repeats: 1
+  inner_folds: 5
+  comparator: "the tracked first-repeat ridge OOF AUROC from the primary model"
+  empirical_tail: "one-sided null AUROC at least observed"
+duration_sensitivity:
+  dataset_id: "GSE189005"
+  strata:
+    - "within 5 years"
+    - "above 15 years"
+  contrast: "DR_vs_DM_NO_DR"
+  bootstrap_replicates: 2000
+coverage_audit_thresholds:
+  - 0.60
+  - 0.70
+  - 0.80
+interpretation: "all outputs are sensitivity-only; favorable alternatives cannot replace the primary benchmark or upgrade the pathway-model label"

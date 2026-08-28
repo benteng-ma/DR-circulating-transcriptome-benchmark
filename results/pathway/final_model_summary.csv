@@ -1,0 +1,2 @@
+"selected_algorithm","active_pathway_n","retained_pathway_n","locked_cutoff","discovery_n","discovery_dr_n","discovery_dm_no_dr_n","median_outer_active_set_jaccard","final_label","config_sha256","source_script","git_commit","random_seed","generated_at"
+"ridge_logistic",34,34,0.540590697929583,143,69,74,1,"pathway-based benchmark model","9873dae84bb65678d806f5cb866ad9fc5c398c7dcc2325ec8c7fa31bb258de4d","scripts/run_pathway_model.R","bb5847c22ce9bf515e736428125dbb4f7a247fae",20260827,"2026-08-28T03:25:27+0800"

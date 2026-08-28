@@ -1,0 +1,35 @@
+schema_version: 1
+literature_cutoff_date: "2026-08-27"
+primary_comparison: "DR_vs_DM_NO_DR"
+secondary_comparisons:
+  - "DR_vs_HC"
+  - "DM_NO_DR_vs_HC"
+coverage_thresholds:
+  primary: 0.80
+  primary_flagged: 0.70
+  sensitivity_only: 0.60
+signature_scoring:
+  primary: "direction_aware_singscore"
+  sensitivity: "ssGSEA"
+metrics:
+  - "AUROC"
+  - "AUPRC"
+  - "bootstrap_95CI"
+  - "Cliffs_delta"
+bootstrap_replicates: 2000
+random_gene_sets: 500
+random_seed: 20260827
+nested_cv:
+  outer_folds: 5
+  outer_repeats: 10
+  inner_folds: 5
+  algorithms:
+    - "ridge_logistic"
+    - "elastic_net_logistic"
+    - "simple_unpenalized_pathway_score"
+retina_model:
+  donor_effect: "random_intercept"
+  multiple_testing: "Benjamini-Hochberg"
+workers_max: 4
+memory_target_gb: 24
+stop_download_if_free_gb_below: 50

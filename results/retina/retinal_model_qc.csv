@@ -1,0 +1,28 @@
+"signature_id","model_type","n_samples","n_donors","singular","convergence_message","donor_intercept_variance","residual_variance"
+"SIG_P390_3G","additive",79,43,FALSE,"",0.0153701634848161,0.518838463253816
+"SIG_P390_3G","ordinal",79,43,FALSE,"",0.0397251156530634,0.532443231465092
+"SIG_P390_3G","interaction",79,43,FALSE,"",0.186213029852415,0.291470650575532
+"SIG_P396_6G","additive",79,43,FALSE,"",0.229753380496999,0.523316862667898
+"SIG_P396_6G","ordinal",79,43,FALSE,"",0.260027399293069,0.523275768249044
+"SIG_P396_6G","interaction",79,43,FALSE,"",0.250234670639093,0.466885253340524
+"SIG_P397_2G","additive",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.782702371308445
+"SIG_P397_2G","ordinal",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.796128442858803
+"SIG_P397_2G","interaction",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",3.79440348640887e-19,0.73472680154215
+"SIG_P416_2G","additive",79,43,FALSE,"",0.304231462580846,0.427782806600556
+"SIG_P416_2G","ordinal",79,43,FALSE,"",0.374505678682311,0.415748119958622
+"SIG_P416_2G","interaction",79,43,FALSE,"",0.320694785591999,0.405836113782306
+"SIG_P417_2G","additive",79,43,FALSE,"",0.133085212469794,0.35660832449318
+"SIG_P417_2G","ordinal",79,43,FALSE,"",0.269257129286413,0.335081652408213
+"SIG_P417_2G","interaction",79,43,FALSE,"",0.130455344474723,0.347660569191111
+"SIG_P422_3G","additive",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.636785124863304
+"SIG_P422_3G","ordinal",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.68889579036712
+"SIG_P422_3G","interaction",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",7.53429475452376e-17,0.525787844190998
+"SIG_P421_GREEN4","additive",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",6.40169691121264e-16,0.456580908356521
+"SIG_P421_GREEN4","ordinal",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.467058169672475
+"SIG_P421_GREEN4","interaction",79,43,FALSE,"",0.00266695733680784,0.396378774912628
+"SIG_P421_MAGENTA2","additive",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.65009926508367
+"SIG_P421_MAGENTA2","ordinal",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.761393558854416
+"SIG_P421_MAGENTA2","interaction",79,43,TRUE,"boundary (singular) fit: see help('isSingular')",0,0.581318529003607
+"SIG_P425_FLNA1","additive",79,43,FALSE,"",0.157748979349753,0.383766306377075
+"SIG_P425_FLNA1","ordinal",79,43,FALSE,"",0.167139500440901,0.381230816170305
+"SIG_P425_FLNA1","interaction",79,43,FALSE,"",0.15875730565818,0.3495601327913

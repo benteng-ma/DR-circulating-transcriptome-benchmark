@@ -1,0 +1,26 @@
+field,definition,allowed_values_or_unit
+dataset_id,GEO Series accession,GSE identifier
+sample_id,GEO Sample accession,GSM identifier
+donor_id,Participant/donor identifier,NA only when unavailable
+group_original,Verbatim or minimally parsed clinical group,free text
+group_harmonized,Conservative common group,"HC;DM_NO_DR;DR;DN;DPN;OTHER"
+disease_status,Broad diabetes status,"HEALTHY;DIABETES;NA"
+dr_status,Retinopathy status,"YES;NO;NA"
+complication,Named complication,"NONE;DR;DN;DPN;NA"
+sample_source,Source material,free text
+platform,Platform identifier/name,free text
+sex,Reported sex/gender,verbatim
+age,Reported age,years when specified
+diabetes_type,Reported diabetes type,verbatim
+diabetes_duration,Reported diabetes duration,verbatim with unit retained
+hba1c,Reported HbA1c,verbatim with unit retained
+bmi,Reported body mass index,verbatim
+retinal_region,Retinal sampling region,"Macula;Periphery;NA"
+dr_stage,Retinal stage,"CONTROL;DIABETES_NO_DR;NPDR;NPDR_DME;PDR;PDR_DME;NA"
+dme_status,Reported diabetic macular edema status,"TRUE;FALSE;NA or verbatim"
+author_cluster,Author-provided GSE189005 clustering stratum used only for sensitivity,"A;B;C;NA"
+batch,Reported assay batch,verbatim
+rin,RNA integrity number,reported value
+post_mortem_interval,Post-mortem interval,reported value and source unit
+included,Included in at least one planned analysis,TRUE/FALSE
+exclusion_reason,Reason not included,free text

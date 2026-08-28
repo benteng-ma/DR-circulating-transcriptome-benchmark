@@ -1,0 +1,4 @@
+"algorithm","mean_repeat_auroc","sd_repeat_auroc","aggregate_oof_auroc","aggregate_oof_auroc_ci_low","aggregate_oof_auroc_ci_high","aggregate_oof_auprc","selected","algorithm_label"
+"simple_unpenalized_pathway_score",0.645848021934978,0.023508299057662,0.651586368977673,0.559723854289072,0.743649627888758,0.698065762463928,FALSE,"Simple score"
+"ridge_logistic",0.719800235017626,0.0128486021444227,0.736388562475519,0.648056208382295,0.817097532314924,0.743773636429462,TRUE,"Ridge logistic"
+"elastic_net_logistic",0.715217391304348,0.0143076180816363,0.735213474343909,0.650004896200548,0.8174696435566,0.729241446937162,FALSE,"Elastic net"

@@ -1,0 +1,7 @@
+"dataset_id","file_name","assay_scale","n_features","annotation_columns","sample_columns","sampled_nonnegative","sampled_fractional_values","primary_preprocessing_input","notes"
+"GSE221521","GSE221521_gene_expression.xls.gz","FPKM",60675,5,193,TRUE,TRUE,FALSE,"FPKM block is secondary and not treated as raw counts."
+"GSE221521","GSE221521_gene_expression.xls.gz","raw_count",60675,5,193,TRUE,FALSE,TRUE,"Integer count block is present in the same public file; use counts for edgeR/TMM."
+"GSE185011","GSE185011_AllSample_matrix_FPKM.txt.gz","FPKM",39898,1,25,TRUE,TRUE,TRUE,"Use log2(FPKM + 1); stress test only, never training."
+"GSE160306","GSE160306_human_retina_DR_totalRNA_counts.txt.gz","raw_count",58051,1,79,TRUE,FALSE,TRUE,"Use donor-aware TMM/logCPM or voom; preserve region pairing."
+"GSE189005","GSE189005_Analysis_results-RNA.tar.gz","author_differential_results_only",,,0,,,FALSE,"Archive contains author differential-analysis workbooks and clinical files, not a full sample-level normalized matrix; raw CEL/CHP archive is required for primary RMA."
+"GSE189005","GSE189005_RAW.tar","raw_CEL",,,45,,,TRUE,"Raw archive contains 45 CEL.gz and 45 CHP.gz members; CEL files are primary RMA input."

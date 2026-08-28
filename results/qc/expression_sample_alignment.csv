@@ -1,0 +1,6 @@
+"dataset_id","assay_scale","expression_n","metadata_n","missing_from_expression","extra_in_expression","exact_set_match"
+"GSE221521","FPKM",193,193,"","",TRUE
+"GSE221521","raw_count",193,193,"","",TRUE
+"GSE185011","FPKM",25,25,"","",TRUE
+"GSE160306","raw_count",79,79,"","",TRUE
+"GSE189005","raw_CEL",45,45,"","",TRUE

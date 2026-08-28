@@ -1,0 +1,6 @@
+dataset_id,pmid,verification_source,verification_date,notes
+GSE221521,37334311,NCBI GEO accession page,2026-08-27,GEO-listed citation; relationship to signature discovery requires full-text audit
+GSE221521,39466432,NCBI GEO accession page,2026-08-27,GEO-listed citation; relationship to signature discovery requires full-text audit
+GSE185011,35989592,NCBI GEO accession page,2026-08-27,GEO-listed source citation
+GSE160306,34006945,NCBI GEO accession page,2026-08-27,GEO-listed source citation
+GSE189005,,NCBI GEO accession page,2026-08-27,GEO reports citation missing

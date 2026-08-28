@@ -1,0 +1,11 @@
+"gate","pass","value"
+"discovery_oof_interval",TRUE,0.648056208382295
+"gse189005_external_interval",FALSE,0.288888888888889
+"gse185011_external_direction",TRUE,0.68
+"active_pathway_count",FALSE,34
+"outer_active_set_jaccard",TRUE,1
+"selected_pathway_sign_stability",FALSE,0.52
+"external_fixed_cutoff_non_degenerate",FALSE,0
+"complication_fixed_cutoff",FALSE,0
+"retinal_all_samples",FALSE,0.149357089733659
+"retinal_flag_exclusion",FALSE,0.24025001750153

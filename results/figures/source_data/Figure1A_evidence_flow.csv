@@ -1,0 +1,9 @@
+"x","y","label","stage"
+1,1,"235 PubMed records
+from frozen queries","Search"
+2.15,1,"9 full-text reports
+manually audited","Audit"
+3.35,1,"9 reconstructed signatures
+24 unique genes","Reconstruction"
+4.55,1,"Lineage-eligible
+cohort-by-signature tests","Evaluation"

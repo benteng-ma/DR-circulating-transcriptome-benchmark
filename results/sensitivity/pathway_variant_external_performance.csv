@@ -1,0 +1,5 @@
+"variant","dataset_id","algorithm","positive_n","negative_n","auroc","auroc_ci_low","auroc_ci_high"
+"hallmark_only_all_samples","GSE189005","ridge_logistic",10,18,0.472222222222222,0.244305555555556,0.705555555555556
+"hallmark_only_all_samples","GSE185011","ridge_logistic",5,5,0.64,0.24,0.96
+"all_resources_exclude_frozen_flags","GSE189005","ridge_logistic",10,18,0.416666666666667,0.194444444444444,0.655555555555556
+"all_resources_exclude_frozen_flags","GSE185011","ridge_logistic",5,5,0.72,0.36,1

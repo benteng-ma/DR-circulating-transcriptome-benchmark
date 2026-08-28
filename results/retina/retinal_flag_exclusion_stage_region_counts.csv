@@ -1,0 +1,11 @@
+"stage","retinal_region","sample_n"
+"CONTROL","Macula",6
+"DIABETES_NO_DR","Macula",6
+"NPDR","Macula",9
+"NPDR_DME","Macula",4
+"PDR_DME","Macula",2
+"CONTROL","Periphery",8
+"DIABETES_NO_DR","Periphery",8
+"NPDR","Periphery",8
+"NPDR_DME","Periphery",7
+"PDR_DME","Periphery",0

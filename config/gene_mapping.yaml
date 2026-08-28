@@ -1,0 +1,12 @@
+schema_version: 1
+target_namespace: "HGNC approved symbol"
+ensembl_version_suffix: "remove"
+legacy_symbol_correction: "HGNChelper"
+one_to_many: "exclude_and_log"
+ambiguous_mapping: "exclude_and_log"
+duplicate_feature_primary: "annotation_confidence_then_median"
+duplicate_feature_sensitivity: "highest_IQR_without_outcome_use"
+missing_signature_gene_imputation: false
+annotation_versions:
+  org_hs_eg_db: "record_at_execution"
+  hgnc_download: "record_at_execution"
