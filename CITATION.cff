@@ -5,6 +5,9 @@ type: software
 version: 1.0.0
 date-released: 2026-08-28
 license: MIT
+doi: "10.5281/zenodo.22148484"
+repository-code: "https://github.com/benteng-ma/DR-circulating-transcriptome-benchmark"
+url: "https://doi.org/10.5281/zenodo.22148484"
 authors:
   - family-names: "Ma"
     given-names: "Benteng"
